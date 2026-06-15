@@ -1,0 +1,12 @@
+SpeechRecognition==3.10.4
+PyAudio==0.2.14
+pyperclip==1.9.0
+Pillow==10.4.0
+keyboard==0.13.5
+pyautogui==0.9.54
+pystray>=0.19.5
+deepmultilingualpunctuation>=1.0.1
+# Optional — OpenAI Whisper API (fastest, best quality, requires API key):
+openai>=1.0.0
+# Optional — offline STT (no internet required):
+faster-whisper>=1.0.0
