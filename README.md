@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="icon_new.ico" width="80" height="80" alt="SpeakIn Logo"/>
+<img src="icon_preview_new.png" width="80" height="80" alt="SpeakIn Logo"/>
 
 # SpeakIn — Voice to Text
 
